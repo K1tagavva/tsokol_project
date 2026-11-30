@@ -1,4 +1,7 @@
-.env
+cokol.db
 *.db
+*.sqlite3
+.env
 __pycache__/
-.vscode/
+node_modules/
+.venv/
